@@ -569,6 +569,9 @@ export default function About() {
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-4 py-10 font-code text-xs text-muted sm:px-6 md:px-12">
           <span>Designed and built by Satwik Mishra</span>
+          <a href="/privacy" className="text-ink/80 transition-colors hover:text-ink">
+            Privacy policy
+          </a>
           <a href="/" className="text-ink/80 transition-colors hover:text-ink">
             chunkydrive.satwikdevs.in ↗
           </a>
